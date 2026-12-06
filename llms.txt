@@ -1,0 +1,14 @@
+# errcode
+
+> Structured error handling for Rust: derive macros for error codes, HTTP status mapping, and RFC 7807 Problem Details. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [error-codes](https://docs.rs/error-codes): v1.1.1, Structured error handling for Rust: derive macros for error codes, HTTP status mapping, and RFC 7807 Problem Details
+
+## Docs
+
+- [errcode site](https://errcode.wyattau.com/)
+- [Source](https://github.com/WyattAu/errcode)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
